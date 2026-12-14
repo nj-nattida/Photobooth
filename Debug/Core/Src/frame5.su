@@ -1,0 +1,16 @@
+../Core/Inc/frame/FrameFlight.h:117:20:TF_SetPx	16	static
+../Core/Inc/frame/FrameFlight.h:124:20:TF_FillSpan	24	static
+../Core/Inc/frame/FrameFlight.h:129:24:TF_Hash	16	static
+../Core/Inc/frame/FrameFlight.h:137:30:TF_Glyph	24	static
+../Core/Inc/frame/FrameFlight.h:147:24:TF_TextW	24	static
+../Core/Inc/frame/FrameFlight.h:155:20:TF_Text	48	static
+../Core/Inc/frame/FrameFlight.h:182:20:TF_TextC	48	static
+../Core/Inc/frame/FrameFlight.h:196:23:TF_PlaneDot	48	static
+../Core/Inc/frame/FrameFlight.h:228:23:TF_QrModule	24	static
+../Core/Inc/frame/FrameFlight.h:250:20:TF_TicketRow	48	static
+../Core/Inc/frame/FrameFlight.h:335:23:TF_InEllipse	24	static
+../Core/Inc/frame/FrameFlight.h:340:20:TF_StampRow	48	static
+../Core/Inc/frame/FrameFlight.h:365:24:TF_PhotoTop	16	static
+../Core/Inc/frame/FrameFlight.h:371:24:TF_PhotoH	16	static
+../Core/Inc/frame/FrameFlight.h:382:20:frame5_render	56	static
+../Core/Src/frame_wrap.inc:20:13:frame_render_thunk	24	static

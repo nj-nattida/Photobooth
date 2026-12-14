@@ -1,0 +1,5 @@
+../Core/Src/display.c:19:24:RGB565_ToGray	32	static
+../Core/Src/display.c:47:6:TFT_DrawCamera	40	static,ignoring_inline_asm
+../Core/Src/display.c:72:6:TFT_DrawCamera_Scaled	40	static,ignoring_inline_asm
+../Core/Src/display.c:99:6:TFT_DrawCountdown	48	static
+../Core/Src/display.c:121:6:ILI9341_Draw_Image_At	40	static

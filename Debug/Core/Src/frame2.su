@@ -1,0 +1,2 @@
+../Core/Inc/frame/FrameWanted.h:573:20:frame2_render	40	static
+../Core/Src/frame_wrap.inc:20:13:frame_render_thunk	24	static

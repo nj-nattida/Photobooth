@@ -1,0 +1,7 @@
+../Core/Inc/frame/FrameNews.h:136:20:TF_SetPx	16	static
+../Core/Inc/frame/FrameNews.h:144:20:TF_FillSpan	24	static
+../Core/Inc/frame/FrameNews.h:153:20:TF_Text	40	static
+../Core/Inc/frame/FrameNews.h:182:24:TF_PhotoTop	16	static
+../Core/Inc/frame/FrameNews.h:188:24:TF_PhotoH	16	static
+../Core/Inc/frame/FrameNews.h:199:20:frame3_render	64	static
+../Core/Src/frame_wrap.inc:20:13:frame_render_thunk	24	static

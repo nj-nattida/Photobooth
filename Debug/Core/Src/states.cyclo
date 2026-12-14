@@ -1,0 +1,16 @@
+../Core/Src/states.c:88:6:HAL_TIM_PeriodElapsedCallback	5
+../Core/Src/states.c:101:6:HAL_DCMI_FrameEventCallback	2
+../Core/Src/states.c:111:13:CheckButton	5
+../Core/Src/states.c:136:13:draw_frame_numbers	3
+../Core/Src/states.c:156:13:draw_photo_controls	7
+../Core/Src/states.c:230:13:show_current_photo	1
+../Core/Src/states.c:252:13:take_pics	12
+../Core/Src/states.c:340:6:do_idle	6
+../Core/Src/states.c:370:6:do_start	5
+../Core/Src/states.c:392:6:do_image	3
+../Core/Src/states.c:441:6:do_frame_selected	1
+../Core/Src/states.c:468:6:do_frame_selected_update	7
+../Core/Src/states.c:498:6:do_image_selected	2
+../Core/Src/states.c:517:6:do_image_selected_update	12
+../Core/Src/states.c:568:6:do_print	9
+../Core/Src/states.c:620:6:do_waiting_for_print	5

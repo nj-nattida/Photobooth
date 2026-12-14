@@ -1,0 +1,2 @@
+../Core/Inc/frame/FrameReciept.h:670:20:frame1_render	40	static
+../Core/Src/frame_wrap.inc:20:13:frame_render_thunk	24	static

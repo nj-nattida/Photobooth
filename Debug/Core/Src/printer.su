@@ -1,0 +1,12 @@
+../Core/Src/printer.c:30:6:HAL_UART_RxCpltCallback	16	static
+../Core/Src/printer.c:36:6:HAL_UART_ErrorCallback	16	static
+../Core/Src/printer.c:43:9:Printer_CheckDone	8	static
+../Core/Src/printer.c:54:6:Printer_GetResult	24	static
+../Core/Src/printer.c:63:17:Printer_Query	24	static
+../Core/Src/printer.c:72:6:Printer_ReportStatus	40	static
+../Core/Src/printer.c:98:6:Printer_Test	48	static
+../Core/Src/printer.c:152:24:PixelGray	32	static
+../Core/Src/printer.c:161:13:BuildPrintLut	24	static
+../Core/Src/printer.c:170:6:Printer_PrintImage	160	static
+../Core/Src/printer.c:271:16:MyPhotoDot	88	static
+../Core/Src/printer.c:321:5:Printer_PrintStrip	120	static

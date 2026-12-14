@@ -1,0 +1,12 @@
+../Core/Src/camera.c:22:16:CAM_IO_Init	4	static
+../Core/Src/camera.c:27:16:CAM_IO_DeInit	4	static
+../Core/Src/camera.c:32:13:CAM_I2C_Recover	8	static
+../Core/Src/camera.c:39:16:CAM_IO_WriteReg	112	static
+../Core/Src/camera.c:54:16:CAM_IO_ReadReg	48	static
+../Core/Src/camera.c:68:16:CAM_IO_GetTick	8	static
+../Core/Src/camera.c:74:6:Camera_HardwareReset	8	static
+../Core/Src/camera.c:91:9:Camera_Init	40	static
+../Core/Src/camera.c:130:10:Camera_GetID	4	static
+../Core/Src/camera.c:138:9:Camera_SetMirror	16	static
+../Core/Src/camera.c:143:9:Camera_SetContrast	16	static
+../Core/Src/camera.c:148:6:I2C_Scan	72	static

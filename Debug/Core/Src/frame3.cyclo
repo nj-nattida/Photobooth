@@ -1,0 +1,7 @@
+../Core/Inc/frame/FrameNews.h:136:20:TF_SetPx	3
+../Core/Inc/frame/FrameNews.h:144:20:TF_FillSpan	2
+../Core/Inc/frame/FrameNews.h:153:20:TF_Text	11
+../Core/Inc/frame/FrameNews.h:182:24:TF_PhotoTop	3
+../Core/Inc/frame/FrameNews.h:188:24:TF_PhotoH	1
+../Core/Inc/frame/FrameNews.h:199:20:frame3_render	30
+../Core/Src/frame_wrap.inc:20:13:frame_render_thunk	1

@@ -1,0 +1,5 @@
+../Core/Src/display.c:19:24:RGB565_ToGray	3
+../Core/Src/display.c:47:6:TFT_DrawCamera	3
+../Core/Src/display.c:72:6:TFT_DrawCamera_Scaled	3
+../Core/Src/display.c:99:6:TFT_DrawCountdown	2
+../Core/Src/display.c:121:6:ILI9341_Draw_Image_At	3
